@@ -1,0 +1,5 @@
+GOTHIC NIGHT C64 - controlli
+
+MOVIMENTO: WASD oppure frecce
+ATTACCO:   SPAZIO
+PAUSA:     ESC
